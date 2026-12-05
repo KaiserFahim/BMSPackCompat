@@ -1,0 +1,24 @@
+{
+  "name": "BMSPackCompat",
+  "repo": "BMSPackCompat",
+  "version": "1.0.0",
+  "live": false,
+  "artifact": "artifacts/BMSPackCompat-1.0.0.jar",
+  "sha256": "6f756d30fa896a36594f10aca6cab859f0838a13fabea207c127a5d53e67be77",
+  "source_root": null,
+  "source_files": [
+    {
+      "class": "net/bms/packcompat/BMSPackCompat",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\pack_compat_20261031\\BMSPackCompat.java",
+      "sha256": "0c01987f9017904e28216aa9b5f4783be8c19b1ccd6bfe422b460832a7995b47",
+      "alternatives": []
+    }
+  ],
+  "classes_without_located_source": [],
+  "matching_local_jars": [
+    "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\pack_compat_20261031\\BMSPackCompat-1.0.0.jar",
+    "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\pack_compat_20261031\\release\\plugins\\BMSPackCompat-1.0.0.jar"
+  ],
+  "source_build_match": "not rebuilt; exact server artifact archived separately",
+  "binary_omitted_secret_files": []
+}

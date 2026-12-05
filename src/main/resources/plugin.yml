@@ -1,0 +1,6 @@
+name: BMSPackCompat
+version: 1.0.0
+main: net.bms.packcompat.BMSPackCompat
+api-version: "26.2"
+depend: [ItemsAdder]
+description: Preserves personal vanilla shield and totem pack models during iazip
